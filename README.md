@@ -437,4 +437,4 @@ gradlew.bat test
 
 ## License
 
-No license file was present in the project files reviewed. Add a `LICENSE` file and update this section if you intend to publish the project under an open-source license.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
