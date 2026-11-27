@@ -347,11 +347,11 @@ Use Swagger UI or an API client such as Postman to explore and send requests to 
 
 ### 1. Clone the repository
 
-Replace `<your-repository-url>` with your actual GitHub repository URL before publishing this README.
+
 
 ```bash
-git clone <your-repository-url>
-cd <project-directory>
+git clone https://github.com/Rahul57-sa/Library-Management-System.git
+cd Library-Management-System
 ```
 
 ### 2. Create the PostgreSQL database
